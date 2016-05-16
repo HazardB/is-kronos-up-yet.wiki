@@ -1,5 +1,3 @@
-# FAQ
-
 ## Q: How does the automated server status work?
 A: I have a worker job that pings the Kronos game servers every 20 seconds. For every ping made, a report is stored on the response (up or down), which is then retrieved by the front-end via an API. 
 
